@@ -16,7 +16,7 @@
     <div id="loader" class="d-none">
       <div class="spinner-border text-warning"></div>
     </div>
-    <div id="toasts"></div>
+    <div id="toasts"></div> 
     <!-- LOGIN -->
     <div id="login" class="login-wrap">
       <form id="loginForm" class="card p-4 shadow">
@@ -42,6 +42,65 @@
           required
         />
         <button class="btn btn-warning w-100">Ingresar</button>
+        <p class="text-center small mt-3 mb-0">
+          ¿No tienes cuenta?
+          <a href="#" id="showRegister" class="link-warning">Regístrate</a>
+        </p>
+      </form>
+      <!-- REGISTRO -->
+      <form id="registerForm" class="card p-4 shadow d-none" novalidate>
+        <img
+          src="assets/images/logo.svg"
+          alt="logo"
+          width="64"
+          class="mx-auto d-block"
+        />
+        <h2 class="text-center">Crear cuenta</h2>
+        <input
+          id="regName"
+          type="text"
+          class="form-control my-2"
+          placeholder="Nombre completo"
+          autocomplete="name"
+          required
+        />
+        <input
+          id="regEmail"
+          type="email"
+          class="form-control mb-2"
+          placeholder="Correo"
+          autocomplete="email"
+          required
+        />
+        <input
+          id="regPhone"
+          type="tel"
+          class="form-control mb-2"
+          placeholder="Teléfono (opcional)"
+          autocomplete="tel"
+        />
+        <input
+          id="regPassword"
+          type="password"
+          class="form-control mb-2"
+          placeholder="Contraseña (mínimo 6 caracteres)"
+          autocomplete="new-password"
+          minlength="6"
+          required
+        />
+        <input
+          id="regPassword2"
+          type="password"
+          class="form-control mb-2"
+          placeholder="Confirmar contraseña"
+          autocomplete="new-password"
+          required
+        />
+        <button class="btn btn-warning w-100">Registrarme</button>
+        <p class="text-center small mt-3 mb-0">
+          ¿Ya tienes cuenta?
+          <a href="#" id="showLogin" class="link-warning">Inicia sesión</a>
+        </p>
       </form>
     </div>
     <!-- APP -->
